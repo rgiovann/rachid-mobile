@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="idades">
+        <item>@string/idade_18_25</item>
+        <item>@string/idade_26_35</item>
+        <item>@string/idade_36_50</item>
+        <item>@string/idade_51_mais</item>
+    </string-array>
+
+    <string-array name="participantes_nome">
+        <item>Lucas Silva</item>
+        <item>Ana Beatriz</item>
+        <item>Rafael Costa</item>
+        <item>Juliana Mendes</item>
+        <item>Bruno Oliveira</item>
+        <item>Camila Rocha</item>
+        <item>Felipe Martins</item>
+        <item>Larissa Lima</item>
+        <item>Thiago Souza</item>
+        <item>Patrícia Fernandes</item>
+    </string-array>
+
+    <string-array name="participantes_email">
+        <item>lucas.silva@gmail.com</item>
+        <item>ana.beatriz@hotmail.com</item>
+        <item>rafael.costa@yahoo.com</item>
+        <item>juliana.mendes@gmail.com</item>
+        <item>bruno.oliveira@outlook.com</item>
+        <item>camila.rocha@yahoo.com.br</item>
+        <item>felipe.martins@gmail.com</item>
+        <item>larissa.lima@hotmail.com</item>
+        <item>thiago.souza@live.com</item>
+        <item>patricia.fernandes@gmail.com</item>
+    </string-array>
+
+    <integer-array name="participantes_eh_isento">
+        <item>0</item>
+        <item>1</item>
+        <item>1</item>
+        <item>0</item>
+        <item>1</item>
+        <item>0</item>
+        <item>1</item>
+        <item>1</item>
+        <item>0</item>
+        <item>1</item>
+    </integer-array>
+
+    <integer-array name="participantes_idade">
+        <item>0</item>
+        <item>3</item>
+        <item>3</item>
+        <item>1</item>
+        <item>3</item>
+        <item>2</item>
+        <item>2</item>
+        <item>0</item>
+        <item>1</item>
+        <item>1</item>
+    </integer-array>
+
+    <integer-array name="participantes_sexo">
+        <item>0</item>
+        <item>1</item>
+        <item>0</item>
+        <item>1</item>
+        <item>0</item>
+        <item>1</item>
+        <item>0</item>
+        <item>1</item>
+        <item>0</item>
+        <item>1</item>
+    </integer-array>
+
+</resources>
